@@ -1,0 +1,6 @@
+{
+  "name": "ReliefLink Swarm",
+  "description": "Emergency operations and explainable supply-chain dispatch coordination prototype for simulated disaster response.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
